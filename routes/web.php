@@ -21,6 +21,7 @@ Route::get('/', function () { // Home route rendering landing and public worksho
 
 Route::get('/tracking/{code?}', [ReparacionController::class, 'track'])->name('reparaciones.track'); // Clean public tracking route
 Route::get('/buscar_reparaciones', [ReparacionController::class, 'track'])->name('reparaciones.buscar'); // Backward compatible search route
+Route::view('/disenos', 'disenos')->name('disenos.index'); // Interactive visual showcase for surf design directions
 
 Route::get('/dashboard', [ReparacionController::class, 'dashboard'])->middleware(['auth', 'verified'])->name('dashboard'); // Workshop analytics dashboard
 
